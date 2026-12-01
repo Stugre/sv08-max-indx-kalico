@@ -13,8 +13,52 @@ It was built on 17 Nov 2026 for a Bambu Lab H3C, Bambu PC filament and a 0.4 mm 
 | 5 | Rear left/right mountings (Sovol enclosure) | 5.3 h, 135 g |
 | | **Total** | **≈ 21 h, ≈ 480 g PC** |
 
-Previews: [plate 1](preview/plate_1.png) · [2](preview/plate_2.png) · [3](preview/plate_3.png) ·
-[4](preview/plate_4.png) · [5](preview/plate_5.png)
+![All 5 plates](renders/all-plates.png)
+
+<details><summary>Each plate on its own (click to expand)</summary>
+
+![Plate 1](renders/plate_1.png)
+![Plate 2](renders/plate_2.png)
+![Plate 3](renders/plate_3.png)
+![Plate 4](renders/plate_4.png)
+![Plate 5](renders/plate_5.png)
+
+</details>
+
+## Parts list: 30 parts for a 4-tool build
+
+| Qty | Part | Plate |
+|---|---|---|
+| 1 | Shrink test XY frame 100x100 | 1 |
+| 1 | Shrink test Z tower 50mm | 1 |
+| 1 | PTFE comb x4 spool side (fit test) | 1 |
+| 1 | Toolhead mount MGN12 v2.0 | 2 |
+| 1 | Dock spacer T0 | 2 |
+| 1 | Dock spacer T1 | 2 |
+| 1 | Dock spacer T2 | 2 |
+| 1 | Dock spacer T3 | 2 |
+| 1 | Dock spacer Demon face | 2 |
+| 1 | Belt helper tool v1.1 | 3 |
+| 2 | Bed spacer long | 3 |
+| 4 | Bed spacer round | 3 |
+| 1 | Rail mount lower left | 3 |
+| 1 | Rail mount lower right | 3 |
+| 1 | Rail mount upper left | 3 |
+| 1 | Rail mount upper right | 3 |
+| 1 | Rear fan spacer (enclosure) v1.0 | 4 |
+| 1 | INDX LINK cover v1.2.1 | 4 |
+| 1 | INDX LINK mount v1.3 | 4 |
+| 1 | INDX LINK base v1.1 | 4 |
+| 2 | Rear PTFE holder (10 mm thread) | 4 |
+| 1 | PTFE comb x4 large, tool side | 4 |
+| 1 | Rear left mountings (enclosure) v1.0 | 5 |
+| 1 | Rear right mountings (enclosure) v1.0 | 5 |
+| 1 | INDX LINK enclosure mount v1.0 | 5 |
+| **30** | **Total** | |
+
+The two rear PTFE holders are the same part. The `thread-1` and `thread-2` STLs only differ in their position in the file.
+Top-down layout previews are in [`preview/`](preview). The renders are made from the 3mf with
+[`tools/render_plates.py`](../../tools/render_plates.py).
 
 ## ⚠ Shrinkage is built into this file
 

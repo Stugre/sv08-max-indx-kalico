@@ -14,6 +14,12 @@ before the next starts.
 > **Status:** nothing in `config/` has been run on a printer yet. This README is updated as each stage is tested.
 > Use it at your own risk, and back up your printer first (see [docs/stage-1-kalico-migration.md](docs/stage-1-kalico-migration.md)).
 
+## The print set at a glance
+
+![SV08 Max INDX 4-tool print set: 5 plates, 30 parts](print/plates/renders/all-plates.png)
+
+Full parts list and print settings: [print/plates](print/plates).
+
 ## What's in this repo
 
 | Folder | Contents |
