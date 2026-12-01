@@ -27,9 +27,12 @@
 
 ## Checklist
 
-1. ☐ **Back up the host**: full archive of `/home/sovol`, systemd units and `/boot` config.
-2. ☐ **Back up all three boards' firmware with an ST-Link** (STM32CubeProgrammer, full flash read). Sovol doesn't publish it.
-3. ☐ **Work on a clone:** copy the stock eMMC onto a spare eMMC and keep the original untouched.
+1. ☐ **Fresh host backup** once the printer is idle (`Backup-SV08.ps1 -Label before-kalico`): `/home/sovol`, systemd units and `/boot` config.
+2. ☐ **Keep a stock eMMC untouched.** Run Kalico on a second eMMC and store the original.
+3. ☐ **Board firmware.** Kalico replaces the firmware on the mainboard (STM32H750) and the toolhead board (STM32F103).
+   - **With spare stock boards** (this build): no dump is needed. Label the spares "stock, don't flash".
+   - **Without spares:** read each chip's flash with an ST-Link and STM32CubeProgrammer before flashing. If a chip is read-protected,
+     don't change its protection settings (that wipes it). Rebuild Sovol's firmware from the backed-up `klipper` source and `.config*` instead.
 4. ☐ Update KIAUH (`firmware/kiauh`), then switch the Klipper repo to Kalico `main` (`firmware/kalico`).
 5. ☐ Flash Kalico to `mcu` and `extra_mcu` over CAN with Katapult (`firmware/katapult`). Then decide on `buffer_mcu`.
 6. ☐ Load the converted `config/printer.cfg` *(coming next)*.
@@ -37,4 +40,7 @@
 
 ## Going back to stock
 
-The host can be restored from the step 1 backup. **The boards can't**, unless you have the step 2 ST-Link dumps.
+- **Host:** restore the step 1 backup, or refit the stored stock eMMC.
+- **Boards:** fit the spare stock boards (or flash back the ST-Link dumps). Spare boards have their own CAN IDs, so update
+  `canbus_uuid` under `[mcu]` and `[mcu extra_mcu]` (`canbus_query.py` finds them). Check in Mainsail that their firmware
+  version matches what the host expects (stock here: mainboard `aeb4421`, toolhead `cc8afd8`).

@@ -49,5 +49,5 @@ Good quality **VHB tape** works as a stopgap for the PTFE mounts and the INDX LI
 - The **Bondtech INDX** kit itself, configured for **4 tools** (from Bondtech).
 - **PTFE tube** for 4 tool paths (spool → rear holder → comb → tool).
 - **Filament for the printed parts:** about 480 g of PC for the 4-tool set (see `print/plates`). ASA/ABS also works.
-- **For stage 1:** an **ST-Link V2** (or compatible) to back up Sovol's stock board firmware before flashing Kalico.
-  Sovol doesn't publish that firmware, so the backup is the only way back.
+- **For stage 1:** either spare stock boards (mainboard, toolhead, buffer) **or** an **ST-Link V2** to back up Sovol's
+  board firmware before flashing Kalico. Sovol doesn't publish that firmware.
