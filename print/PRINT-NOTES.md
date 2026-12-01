@@ -7,6 +7,10 @@ GPL-3.0. Only the **SV08 Max** parts are here. The folders are numbered in the o
 is required, because the tolerances are very tight.
 **All parts:** slicer supports off, 3–4 walls, 40 %+ gyroid infill.
 
+**This build has 4 tools.** You need dock spacers **T0–T3** + the Demon face spacer, and the **x4** PTFE combs
+(one small for the spool side, one large for the tool side). The other combs and spacers are only for 5–8 tools.
+The quickest route is the ready-made project in [`plates/`](plates), which has exactly this set on 5 plates.
+
 | Folder | Material | Layer | Notes |
 |---|---|---|---|
 | `01 Toolhead mount` | ASA/ABS | 0.12–0.2 mm, first layer 0.2 | Has built-in supports. Push them out with a 2 mm hex key through the 4 central MGN12 holes |

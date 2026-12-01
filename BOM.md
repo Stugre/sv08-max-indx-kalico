@@ -1,7 +1,8 @@
 # Bill of materials: SV08 Max INDX conversion
 
 Hardware for the **SV08 Max**, taken from 3DPrintDemon's integration guide (Printables, updated 23 Aug 2026).
-Quantities are for one printer. Check the guide for the SV08 OG.
+Quantities are for one printer with a **4-tool INDX** (T0–T3) in the **Sovol enclosure**. Check the guide for the
+SV08 OG.
 
 ## 15×15 extrusion (tool mounting rail)
 
@@ -45,6 +46,8 @@ Good quality **VHB tape** works as a stopgap for the PTFE mounts and the INDX LI
 
 ## Not in this list
 
-- The **Bondtech INDX** kit itself (from Bondtech).
+- The **Bondtech INDX** kit itself, configured for **4 tools** (from Bondtech).
+- **PTFE tube** for 4 tool paths (spool → rear holder → comb → tool).
+- **Filament for the printed parts:** about 480 g of PC for the 4-tool set (see `print/plates`). ASA/ABS also works.
 - **For stage 1:** an **ST-Link V2** (or compatible) to back up Sovol's stock board firmware before flashing Kalico.
   Sovol doesn't publish that firmware, so the backup is the only way back.

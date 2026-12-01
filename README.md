@@ -1,8 +1,9 @@
 # Sovol SV08 Max → Kalico → Bondtech INDX
 
 A worked, documented conversion of a stock **Sovol SV08 Max** to **[Kalico](https://github.com/KalicoCrew/kalico)**
-firmware and then to the **[Bondtech INDX](https://www.bondtech.se/indx-by-bondtech/)** toolchanger. It's done
-in three stages, and each stage is checked on the printer before the next starts.
+firmware and then to a **4-tool [Bondtech INDX](https://www.bondtech.se/indx-by-bondtech/)** toolchanger
+(T0–T3), fitted inside the **Sovol enclosure**. It's done in three stages, and each stage is checked on the printer
+before the next starts.
 
 | Stage | What | Status |
 |---|---|---|
@@ -17,7 +18,8 @@ in three stages, and each stage is checked on the printer before the next starts
 
 | Folder | Contents |
 |---|---|
-| [`print/`](print) | Every printed part the SV08 **Max** needs for INDX, in print order. See [print/PRINT-NOTES.md](print/PRINT-NOTES.md) |
+| [`print/plates/`](print/plates) | **Print-ready Bambu Studio project: every part for the 4-tool build on 5 plates** (about 21 h, 480 g of PC), with shrinkage compensation and previews |
+| [`print/`](print) | Every SV08 **Max** INDX part as separate STLs, in fitting order (including the 5–8 tool combs and spacers). See [print/PRINT-NOTES.md](print/PRINT-NOTES.md) |
 | [`cad/`](cad) | STEP files for the same parts, for remixing |
 | [`firmware/`](firmware) | Git submodules pinned to the exact versions used: Kalico, Katapult, KIAUH and Bondtech's INDX repo |
 | [`docs/`](docs) | Step-by-step notes for each stage |
