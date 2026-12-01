@@ -1,0 +1,12 @@
+[submodule "firmware/kalico"]
+	path = firmware/kalico
+	url = https://github.com/KalicoCrew/kalico.git
+[submodule "firmware/katapult"]
+	path = firmware/katapult
+	url = https://github.com/Arksine/katapult.git
+[submodule "firmware/kiauh"]
+	path = firmware/kiauh
+	url = https://github.com/dw-0/kiauh.git
+[submodule "firmware/INDX"]
+	path = firmware/INDX
+	url = https://github.com/BondtechAB/INDX.git
